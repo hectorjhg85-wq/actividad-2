@@ -1,0 +1,8 @@
+{
+  "python": "3.12.14",
+  "sistema": "Windows-11-10.0.26300-SP0",
+  "replicas": 5,
+  "presupuesto": 3000,
+  "presupuesto_pequeno": 2000000,
+  "iteraciones": 2500
+}
